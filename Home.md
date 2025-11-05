@@ -16,15 +16,6 @@ Colosseum provides the following features to streamline plugin development:
 
 ## API Reference
 
-### Core Components
-
-* [ColosseumPlugin](api/ColosseumPlugin.md) - Main plugin class
-* [Command System](api/commands.md) - Command handling classes and interfaces
-* [Scheduler](api/scheduler.md) - Task scheduling interfaces
-* [I18n Manager](api/i18n.md) - Internationalization system
-* [Listeners](api/listeners.md) - Event handling system
-* [Version System](api/version.md) - Version compatibility utilities
-
 ## Quick Example
 
 ```kotlin
