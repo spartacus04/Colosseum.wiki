@@ -5,11 +5,11 @@ Welcome to the Colosseum API documentation! This API is designed to simplify plu
 Colosseum provides the following features to streamline plugin development:
 
 * **[Command Handling](command-handling.md)** - Advanced command system with automatic argument parsing and tab completion
-* **[Event Handling](event-handling.md)** - Simplified event listener registration with version compatibility
+* **[Event Handling](Event-handling)** - Simplified event listener registration with version compatibility
 * **[Configuration Management](configuration.md)** - Annotation-based configuration handling
 * **[Internationalization (i18n)](i18n.md)** - Multi-language support with static and dynamic language loading
-* **[Logging](logging.md)** - Enhanced logging with formatted messages and debug mode
-* **[Scheduler](scheduler.md)** - Universal task scheduler supporting Spigot, Paper, and Folia
+* **[Logging](Logging)** - Enhanced logging with formatted messages and debug mode
+* **[Scheduler](Scheduler)** - Universal task scheduler supporting Spigot, Paper, and Folia
 * **[Version Utilities](version-utilities.md)** - Minecraft version detection and compatibility checking
 * **[Update Checker](update-checker.md)** - Built-in GitHub release version checking
 * **Singleton GSON Instance** - Pre-configured GSON instance for JSON operations
