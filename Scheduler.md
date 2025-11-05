@@ -1,5 +1,3 @@
-# Scheduler
-
 The Colosseum scheduler provides a universal API for task scheduling that works seamlessly across Spigot, Paper, and Folia servers.
 
 ## Overview
