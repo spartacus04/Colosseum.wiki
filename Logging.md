@@ -1,5 +1,3 @@
-# Logging
-
 Colosseum provides an enhanced logging system with colored console output, message formatting, and debug mode support.
 
 ## Basic Logging
