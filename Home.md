@@ -4,7 +4,7 @@ Welcome to the Colosseum API documentation! This API is designed to simplify plu
 
 Colosseum provides the following features to streamline plugin development:
 
-* **[Command Handling](command-handling.md)** - Advanced command system with automatic argument parsing and tab completion
+* **[Command Handling](Command-Handling)** - Advanced command system with automatic argument parsing and tab completion
 * **[Event Handling](Event-handling)** - Simplified event listener registration with version compatibility
 * **[Configuration Management](Config-Management)** - Annotation-based configuration handling
 * **[Internationalization (i18n)](Internationalization-(i18n))** - Multi-language support with static and dynamic language loading
