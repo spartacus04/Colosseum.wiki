@@ -1,5 +1,3 @@
-# Event Handling
-
 Colosseum provides a simplified event handling system with automatic registration and version compatibility checking.
 
 ## Basic Event Listener
