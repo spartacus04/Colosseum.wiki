@@ -1,5 +1,3 @@
-# Colosseum API Documentation
-
 Welcome to the Colosseum API documentation! This API is designed to simplify plugin development for Spigot, Paper, and Folia servers.
 
 ## Features
