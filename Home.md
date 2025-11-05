@@ -7,7 +7,7 @@ Colosseum provides the following features to streamline plugin development:
 * **[Command Handling](command-handling.md)** - Advanced command system with automatic argument parsing and tab completion
 * **[Event Handling](Event-handling)** - Simplified event listener registration with version compatibility
 * **[Configuration Management](Config-Management)** - Annotation-based configuration handling
-* **[Internationalization (i18n)](i18n.md)** - Multi-language support with static and dynamic language loading
+* **[Internationalization (i18n)](Internationalization-(i18n))** - Multi-language support with static and dynamic language loading
 * **[Logging](Logging)** - Enhanced logging with formatted messages and debug mode
 * **[Scheduler](Scheduler)** - Universal task scheduler supporting Spigot, Paper, and Folia
 * **[Version Utilities](Utilities)** - Minecraft version detection and compatibility checking
