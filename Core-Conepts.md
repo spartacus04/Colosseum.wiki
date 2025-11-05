@@ -1,5 +1,3 @@
-# Core Concepts
-
 This guide covers the core concepts and design principles of the Colosseum API.
 
 ## Architecture Overview
