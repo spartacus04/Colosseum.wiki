@@ -51,13 +51,13 @@ Create language files in your plugin's resources:
 **resources/lang/en.json**:
 ```json
 {
-  "welcome": "Welcome to the server, {player}!",
-  "goodbye": "Goodbye, {player}!",
-  "join.broadcast": "{player} joined the game",
-  "quit.broadcast": "{player} left the game",
+  "welcome": "Welcome to the server, %player%!",
+  "goodbye": "Goodbye, %player%!",
+  "join.broadcast": "%player% joined the game",
+  "quit.broadcast": "%player% left the game",
   "error.permission": "You don't have permission to do that!",
-  "command.give.success": "Gave {amount} {item} to {player}",
-  "command.give.error": "Failed to give items to {player}"
+  "command.give.success": "Gave %amount% %item% to %player%",
+  "command.give.error": "Failed to give items to %player%"
 }
 ```
 
@@ -191,8 +191,8 @@ Use `{placeholder}` syntax in your messages:
 
 ```kotlin
 addStaticLanguage("en", mapOf(
-    "welcome" to "Welcome, {player}!",
-    "give.success" to "Gave {amount} {item} to {target}"
+    "welcome" to "Welcome, %player%!",
+    "give.success" to "Gave %amount% %item% to %target%"
 ))
 
 // Usage
@@ -208,7 +208,7 @@ player.sendI18nInfo("give.success",
 
 ```kotlin
 addStaticLanguage("en", mapOf(
-    "stats" to "{player} has {kills} kills and {deaths} deaths (K/D: {ratio})"
+    "stats" to "%player% has %kills% kills and %deaths% deaths (K/D: %ratio%)"
 ))
 
 player.sendI18nInfo("stats",
@@ -225,9 +225,9 @@ Use Minecraft color codes in your messages:
 
 ```kotlin
 addStaticLanguage("en", mapOf(
-    "welcome" to "&aWelcome, &b{player}&a!",
-    "error" to "&c&lERROR: &r&c{message}",
-    "success" to "&2✓ &a{message}"
+    "welcome" to "§aWelcome, §b%player%§a!",
+    "error" to "§c§lERROR: §r§c%message%",
+    "success" to "§2✓ §a%message%"
 ))
 ```
 
