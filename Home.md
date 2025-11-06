@@ -27,7 +27,7 @@ class MyPlugin : ColosseumPlugin() {
         buildI18nManager {
             setDefaultLanguage("en")
             addStaticLanguage("en", mapOf(
-                "welcome" to "Welcome to the server, {player}!",
+                "welcome" to "Welcome to the server, %player%!",
                 "error.permission" to "You don't have permission!"
             ))
         }
