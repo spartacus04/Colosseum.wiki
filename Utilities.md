@@ -29,8 +29,8 @@ val isSpigot = serverVersion.isSpigot         // true/false
 val isFolia = serverVersion.isFolia           // true/false
 
 // Version era
-val isLegacy = serverVersion.isLegacy         // < 1.13
-val isModern = serverVersion.isModern         // >= 1.13
+val isLegacy = serverVersion.isLegacy         // < 1.21.11
+val isModern = serverVersion.isModern         // >= 26.1
 ```
 
 ### Version Comparison
