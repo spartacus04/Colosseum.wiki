@@ -21,7 +21,6 @@ class MyPlugin : ColosseumPlugin() {
 // Version information
 val version = serverVersion.toString()        // "1.20.1"
 val branding = serverVersion.branding         // "Paper version git-Paper-XXX"
-val revision = serverVersion.revision         // net.minecraft.server revision
 
 // Server type detection
 val isPaper = serverVersion.isPaper           // true/false
